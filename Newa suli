@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harisiddhi Newa Suli - Authentic Nepali Cuisine</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #A0522D;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Harisiddhi Newa Suli</h1>
+        <p>Authentic Newari Cuisine in Lalitpur, Nepal</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Harisiddhi Newa Suli is a traditional Newari restaurant located in the heart of Lalitpur, Nepal. We serve authentic Newari dishes that have been passed down through generations, offering a taste of Nepal's rich cultural heritage. Our cozy atmosphere and friendly service make it the perfect spot for locals and tourists alike.</p>
+        <img src="https://via.placeholder.com/800x400?text=Harisiddhi+Newa+Suli+Interior" alt="Interior of Harisiddhi Newa Suli">
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <p>Explore our selection of traditional Newari delicacies:</p>
+        <ul>
+            <li><strong>Yomari:</strong> Steamed dumplings filled with sweet sesame and molasses.</li>
+            <li><strong>Choila:</strong> Spicy grilled buffalo meat salad.</li>
+            <li><strong>Sel Roti:</strong> Crispy rice flour bread, a festive treat.</li>
+            <li><strong>Gundruk:</strong> Fermented leafy greens with spices.</li>
+            <li><strong>Buff Momo:</strong> Steamed dumplings with buffalo meat.</li>
+        </ul>
+        <img src="https://via.placeholder.com/800x400?text=Newari+Dishes" alt="Sample Newari dishes">
+    </section>
+
+    <section id="location">
+        <h2>Location</h2>
+        <p>Find us at: J8JP+WGH, Harisiddhi, Lalitpur 44700, Nepal.</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.123456789012!2d85.3379372!3d27.633078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1738dc92c46f%3A0xac25e0e6e6e8c67e!2sJ8JP%2BWGH%20Harisiddhi%20Newa%20Suli%2C%20Lalitpur%2044700!5e0!3m2!1sen!2snp!4v1700000000000!5m2!1sen!2snp" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        <img src="https://via.placeholder.com/800x400?text=Exterior+View" alt="Exterior of Harisiddhi Newa Suli">
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Phone: +977-1-XXXXXXX</p>
+        <p>Email: info@harisiddhinewasuli.com</p>
+        <p>Hours: 10 AM - 8 PM Daily</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Harisiddhi Newa Suli. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
